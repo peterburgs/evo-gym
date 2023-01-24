@@ -1,0 +1,16 @@
+{
+  "cSpell.words": [
+    "abstractwaves",
+    "coverflow",
+    "dmsans",
+    "evogym",
+    "evolvetext",
+    "Formik",
+    "heroicons",
+    "Swiper",
+    "tailwindcss",
+    "toastify"
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
